@@ -1,0 +1,38 @@
+{
+
+"name": "The Strawberry",
+
+"dataColors": [ 
+	"#ff8899",
+	"#9b0000",
+	"#8d8d8d",
+	"#ff0000",
+	"#ff6677",	
+	"#ff4455",
+	"#000985"
+	 ],
+
+
+"background": "#FFFFFF",
+"foreground": "#070f25",
+"tableAccent":"#0F1934",
+	"visualStyles": 
+	{
+		"treemap": {
+            "*": {
+            	"labels": [{
+
+            	    "show": true,
+                    "color": {
+                        "solid": {
+                            "color": "#ffffff"
+                        }
+                    },
+                    "fontSize": 9,
+                    "fontFamily": "Segoe UI"
+                }]
+             }       
+        }
+	}
+
+}

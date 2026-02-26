@@ -1,0 +1,7 @@
+{ 
+    "name": "Administrativo", 
+    "dataColors": ["#FF388C", "#C3597D", "#DE9765", "#8FC75A", "#427B0C", "#3F8B81", "#42788A", "#0D3A58"],
+    "background":"#FFFFFF",
+    "foreground": "#120003",
+    "tableAccent": "#D36070"
+}

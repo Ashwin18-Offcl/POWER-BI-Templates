@@ -1,0 +1,31 @@
+{
+
+	"name": "Black Rose v1",
+
+	"dataColors": [
+
+		"#a66999",
+
+		"#dbc3d6",
+
+		"#ffcff5",
+
+		"#53354d",
+
+		"#6c169d",
+
+		"#27163e",
+
+		"#150c21",
+
+		"#ffffff"
+
+	],
+
+	"background": "#FFFFFF",
+
+	"foreground": "#808080",
+
+	"tableAccent": "#CE2A23"
+
+}

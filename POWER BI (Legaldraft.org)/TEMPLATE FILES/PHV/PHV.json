@@ -1,0 +1,7 @@
+{ 
+    "name": "phv", 
+    "dataColors": ["#113F8C", "#01A4A4", "#00A1CB", "#61AE24", "#D0D102", "#32742C", "#D70060", "#E54028", "#F18D05", "#616161"],
+    "background":"#FFFFFF",
+    "foreground": "#01A4A4",
+    "tableAccent": "#113F8C"
+}
